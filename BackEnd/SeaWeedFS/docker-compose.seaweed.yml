@@ -1,0 +1,56 @@
+version: "3.9"
+
+services:
+  seaweed-master:
+    image: chrislusf/seaweedfs:latest
+    command: master -ip=seaweed-master -port=9333
+    ports:
+      - "9333:9333"
+    volumes:
+      - seaweed-master-data:/data
+    networks:
+      - micro-net
+
+  seaweed-volume:
+    image: chrislusf/seaweedfs:latest
+    command: volume -mserver=seaweed-master:9333 -ip=seaweed-volume -port=8080 -dir=/data
+    ports:
+      - "8080:8080"
+    depends_on:
+      - seaweed-master
+    volumes:
+      - seaweed-volume-data:/data
+    networks:
+      - micro-net
+
+  seaweed-filer:
+    image: chrislusf/seaweedfs:latest
+    command: filer -master=seaweed-master:9333
+    ports:
+      - "8888:8888"
+    depends_on:
+      - seaweed-master
+      - seaweed-volume
+    volumes:
+      - seaweed-filer-data:/data
+    networks:
+      - micro-net
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: rabbitmq
+    ports:
+      - "5672:5672"     # AMQP
+      - "15672:15672"   # UI
+    environment:
+      RABBITMQ_DEFAULT_USER: guest
+      RABBITMQ_DEFAULT_PASS: guest
+    networks:
+      - micro-net
+volumes:
+  seaweed-master-data:
+  seaweed-volume-data:
+  seaweed-filer-data:
+
+networks:
+  micro-net:
+    driver: bridge

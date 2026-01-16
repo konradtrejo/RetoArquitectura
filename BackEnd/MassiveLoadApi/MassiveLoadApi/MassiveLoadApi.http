@@ -1,0 +1,6 @@
+@MassiveLoadApi_HostAddress = http://localhost:5209
+
+GET {{MassiveLoadApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

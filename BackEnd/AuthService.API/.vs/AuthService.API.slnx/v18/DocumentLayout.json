@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\AuthService.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D662E8A-431D-753E-CE2D-5CED3050ED5F}|AuthService.API\\AuthService.API.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\authservice.api\\authservice.api\\controllers\\auth\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D662E8A-431D-753E-CE2D-5CED3050ED5F}|AuthService.API\\AuthService.API.csproj|solutionrelative:authservice.api\\controllers\\auth\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D662E8A-431D-753E-CE2D-5CED3050ED5F}|AuthService.API\\AuthService.API.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\authservice.api\\authservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D662E8A-431D-753E-CE2D-5CED3050ED5F}|AuthService.API\\AuthService.API.csproj|solutionrelative:authservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D662E8A-431D-753E-CE2D-5CED3050ED5F}|AuthService.API\\AuthService.API.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\authservice.api\\authservice.api\\extensions\\diextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D662E8A-431D-753E-CE2D-5CED3050ED5F}|AuthService.API\\AuthService.API.csproj|solutionrelative:authservice.api\\extensions\\diextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D662E8A-431D-753E-CE2D-5CED3050ED5F}|AuthService.API\\AuthService.API.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\authservice.api\\authservice.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0D662E8A-431D-753E-CE2D-5CED3050ED5F}|AuthService.API\\AuthService.API.csproj|solutionrelative:authservice.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D662E8A-431D-753E-CE2D-5CED3050ED5F}|AuthService.API\\AuthService.API.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\authservice.api\\authservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0D662E8A-431D-753E-CE2D-5CED3050ED5F}|AuthService.API\\AuthService.API.csproj|solutionrelative:authservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB6AB413-C669-F5E0-BC03-1063FA1FB9D3}|AuthService.Domain\\AuthService.Domain.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\authservice.api\\authservice.domain\\auth\\application\\services\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB6AB413-C669-F5E0-BC03-1063FA1FB9D3}|AuthService.Domain\\AuthService.Domain.csproj|solutionrelative:authservice.domain\\auth\\application\\services\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB6AB413-C669-F5E0-BC03-1063FA1FB9D3}|AuthService.Domain\\AuthService.Domain.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\authservice.api\\authservice.domain\\auth\\infrastructure\\security\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB6AB413-C669-F5E0-BC03-1063FA1FB9D3}|AuthService.Domain\\AuthService.Domain.csproj|solutionrelative:authservice.domain\\auth\\infrastructure\\security\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB6AB413-C669-F5E0-BC03-1063FA1FB9D3}|AuthService.Domain\\AuthService.Domain.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\authservice.api\\authservice.domain\\auth\\application\\dtos\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB6AB413-C669-F5E0-BC03-1063FA1FB9D3}|AuthService.Domain\\AuthService.Domain.csproj|solutionrelative:authservice.domain\\auth\\application\\dtos\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB6AB413-C669-F5E0-BC03-1063FA1FB9D3}|AuthService.Domain\\AuthService.Domain.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\authservice.api\\authservice.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB6AB413-C669-F5E0-BC03-1063FA1FB9D3}|AuthService.Domain\\AuthService.Domain.csproj|solutionrelative:authservice.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\AuthService.API\\AuthService.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "AuthService.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\AuthService.API\\AuthService.API\\appsettings.Development.json",
+              "RelativeToolTip": "AuthService.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-15T02:41:11.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DIExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\AuthService.API\\AuthService.API\\Extensions\\DIExtensions.cs",
+              "RelativeDocumentMoniker": "AuthService.API\\Extensions\\DIExtensions.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\AuthService.API\\AuthService.API\\Extensions\\DIExtensions.cs",
+              "RelativeToolTip": "AuthService.API\\Extensions\\DIExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T02:30:14.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\AuthService.API\\AuthService.API\\Program.cs",
+              "RelativeDocumentMoniker": "AuthService.API\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\AuthService.API\\AuthService.API\\Program.cs",
+              "RelativeToolTip": "AuthService.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T20:43:01.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\AuthService.API\\AuthService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "AuthService.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\AuthService.API\\AuthService.API\\appsettings.json",
+              "RelativeToolTip": "AuthService.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-14T20:10:50.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\AuthService.API\\AuthService.API\\Controllers\\Auth\\AuthController.cs",
+              "RelativeDocumentMoniker": "AuthService.API\\Controllers\\Auth\\AuthController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\AuthService.API\\AuthService.API\\Controllers\\Auth\\AuthController.cs",
+              "RelativeToolTip": "AuthService.API\\Controllers\\Auth\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T20:10:35.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IJwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\AuthService.API\\AuthService.Domain\\Auth\\Application\\Services\\IJwtTokenService.cs",
+              "RelativeDocumentMoniker": "AuthService.Domain\\Auth\\Application\\Services\\IJwtTokenService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\AuthService.API\\AuthService.Domain\\Auth\\Application\\Services\\IJwtTokenService.cs",
+              "RelativeToolTip": "AuthService.Domain\\Auth\\Application\\Services\\IJwtTokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T20:09:39.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\AuthService.API\\AuthService.Domain\\Auth\\Infrastructure\\Security\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "AuthService.Domain\\Auth\\Infrastructure\\Security\\JwtTokenService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\AuthService.API\\AuthService.Domain\\Auth\\Infrastructure\\Security\\JwtTokenService.cs",
+              "RelativeToolTip": "AuthService.Domain\\Auth\\Infrastructure\\Security\\JwtTokenService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAawCsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T20:08:09.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthDTO.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\AuthService.API\\AuthService.Domain\\Auth\\Application\\DTOs\\AuthDTO.cs",
+              "RelativeDocumentMoniker": "AuthService.Domain\\Auth\\Application\\DTOs\\AuthDTO.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\AuthService.API\\AuthService.Domain\\Auth\\Application\\DTOs\\AuthDTO.cs",
+              "RelativeToolTip": "AuthService.Domain\\Auth\\Application\\DTOs\\AuthDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T20:07:11.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\AuthService.API\\AuthService.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "AuthService.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\AuthService.API\\AuthService.Domain\\Class1.cs",
+              "RelativeToolTip": "AuthService.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T20:04:54.968Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

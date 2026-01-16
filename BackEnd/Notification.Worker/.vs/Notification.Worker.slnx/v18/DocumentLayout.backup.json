@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{540F07B4-0B73-4848-89B7-BB5D2F20CB61}|Notification.Worker\\Notification.Worker.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\notification.worker\\notification.worker\\worker\\rabbitmqconsumerworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{540F07B4-0B73-4848-89B7-BB5D2F20CB61}|Notification.Worker\\Notification.Worker.csproj|solutionrelative:notification.worker\\worker\\rabbitmqconsumerworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{540F07B4-0B73-4848-89B7-BB5D2F20CB61}|Notification.Worker\\Notification.Worker.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\notification.worker\\notification.worker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{540F07B4-0B73-4848-89B7-BB5D2F20CB61}|Notification.Worker\\Notification.Worker.csproj|solutionrelative:notification.worker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{714F1C7C-8508-426A-80E4-F8236B4D0CDD}|Notification.Infrastructure\\Notification.Infrastructure.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\notification.worker\\notification.infrastructure\\messaging\\rabbitmqconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{714F1C7C-8508-426A-80E4-F8236B4D0CDD}|Notification.Infrastructure\\Notification.Infrastructure.csproj|solutionrelative:notification.infrastructure\\messaging\\rabbitmqconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{714F1C7C-8508-426A-80E4-F8236B4D0CDD}|Notification.Infrastructure\\Notification.Infrastructure.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\notification.worker\\notification.infrastructure\\email\\smtpemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{714F1C7C-8508-426A-80E4-F8236B4D0CDD}|Notification.Infrastructure\\Notification.Infrastructure.csproj|solutionrelative:notification.infrastructure\\email\\smtpemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E421E72-089D-4BE6-AEEC-163151BEFAC4}|Notification.Application\\Notification.Application.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\notification.worker\\notification.application\\interfaces\\iemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E421E72-089D-4BE6-AEEC-163151BEFAC4}|Notification.Application\\Notification.Application.csproj|solutionrelative:notification.application\\interfaces\\iemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{714F1C7C-8508-426A-80E4-F8236B4D0CDD}|Notification.Infrastructure\\Notification.Infrastructure.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\notification.worker\\notification.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{714F1C7C-8508-426A-80E4-F8236B4D0CDD}|Notification.Infrastructure\\Notification.Infrastructure.csproj|solutionrelative:notification.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E421E72-089D-4BE6-AEEC-163151BEFAC4}|Notification.Application\\Notification.Application.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\notification.worker\\notification.application\\notification.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9E421E72-089D-4BE6-AEEC-163151BEFAC4}|Notification.Application\\Notification.Application.csproj|solutionrelative:notification.application\\notification.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96A0F149-4772-4BF7-AE66-BB66FE9D1F45}|Notification.Domain\\Notification.Domain.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\notification.worker\\notification.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96A0F149-4772-4BF7-AE66-BB66FE9D1F45}|Notification.Domain\\Notification.Domain.csproj|solutionrelative:notification.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E421E72-089D-4BE6-AEEC-163151BEFAC4}|Notification.Application\\Notification.Application.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\notification.worker\\notification.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E421E72-089D-4BE6-AEEC-163151BEFAC4}|Notification.Application\\Notification.Application.csproj|solutionrelative:notification.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{540F07B4-0B73-4848-89B7-BB5D2F20CB61}|Notification.Worker\\Notification.Worker.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\notification.worker\\notification.worker\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{540F07B4-0B73-4848-89B7-BB5D2F20CB61}|Notification.Worker\\Notification.Worker.csproj|solutionrelative:notification.worker\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RabbitMqConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Infrastructure\\Messaging\\RabbitMqConsumer.cs",
+              "RelativeDocumentMoniker": "Notification.Infrastructure\\Messaging\\RabbitMqConsumer.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Infrastructure\\Messaging\\RabbitMqConsumer.cs",
+              "RelativeToolTip": "Notification.Infrastructure\\Messaging\\RabbitMqConsumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T15:43:36.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SmtpEmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Infrastructure\\Email\\SmtpEmailSender.cs",
+              "RelativeDocumentMoniker": "Notification.Infrastructure\\Email\\SmtpEmailSender.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Infrastructure\\Email\\SmtpEmailSender.cs",
+              "RelativeToolTip": "Notification.Infrastructure\\Email\\SmtpEmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T15:43:19.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IEmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Application\\Interfaces\\IEmailSender.cs",
+              "RelativeDocumentMoniker": "Notification.Application\\Interfaces\\IEmailSender.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Application\\Interfaces\\IEmailSender.cs",
+              "RelativeToolTip": "Notification.Application\\Interfaces\\IEmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T15:42:52.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RabbitMqConsumerWorker.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Worker\\Worker\\RabbitMqConsumerWorker.cs",
+              "RelativeDocumentMoniker": "Notification.Worker\\Worker\\RabbitMqConsumerWorker.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Worker\\Worker\\RabbitMqConsumerWorker.cs",
+              "RelativeToolTip": "Notification.Worker\\Worker\\RabbitMqConsumerWorker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T15:41:23.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Notification.Application",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Application\\Notification.Application.csproj",
+              "RelativeDocumentMoniker": "Notification.Application\\Notification.Application.csproj",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Application\\Notification.Application.csproj",
+              "RelativeToolTip": "Notification.Application\\Notification.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-15T15:40:42.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "Notification.Infrastructure\\Class1.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "Notification.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T15:39:21.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "Notification.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Domain\\Class1.cs",
+              "RelativeToolTip": "Notification.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T15:38:59.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "Notification.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Application\\Class1.cs",
+              "RelativeToolTip": "Notification.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T15:38:31.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Worker\\Program.cs",
+              "RelativeDocumentMoniker": "Notification.Worker\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Worker\\Program.cs",
+              "RelativeToolTip": "Notification.Worker\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T15:30:27.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Worker\\Worker.cs",
+              "RelativeDocumentMoniker": "Notification.Worker\\Worker.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\Notification.Worker\\Notification.Worker\\Worker.cs",
+              "RelativeToolTip": "Notification.Worker\\Worker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T15:30:19.977Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

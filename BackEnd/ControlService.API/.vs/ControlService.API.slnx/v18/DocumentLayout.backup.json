@@ -1,0 +1,445 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC5A18F-D00F-414A-847A-6549BED12C23}|Control.Infrastructure\\Control.Infrastructure.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.infrastructure\\storage\\seaweedfsstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC5A18F-D00F-414A-847A-6549BED12C23}|Control.Infrastructure\\Control.Infrastructure.csproj|solutionrelative:control.infrastructure\\storage\\seaweedfsstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822BC4EB-00C1-4B9A-AF11-45BB81AA27AF}|Control.Application\\Control.Application.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.application\\commands\\createcargaarchivo\\createcargaarchivohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822BC4EB-00C1-4B9A-AF11-45BB81AA27AF}|Control.Application\\Control.Application.csproj|solutionrelative:control.application\\commands\\createcargaarchivo\\createcargaarchivohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443BD871-D354-4ADA-63CA-790ED4059D72}|ControlService.API\\ControlService.API.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\controlservice.api\\controllers\\upload\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{443BD871-D354-4ADA-63CA-790ED4059D72}|ControlService.API\\ControlService.API.csproj|solutionrelative:controlservice.api\\controllers\\upload\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC5A18F-D00F-414A-847A-6549BED12C23}|Control.Infrastructure\\Control.Infrastructure.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.infrastructure\\persistence\\cargaarchivorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC5A18F-D00F-414A-847A-6549BED12C23}|Control.Infrastructure\\Control.Infrastructure.csproj|solutionrelative:control.infrastructure\\persistence\\cargaarchivorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC5A18F-D00F-414A-847A-6549BED12C23}|Control.Infrastructure\\Control.Infrastructure.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.infrastructure\\messaging\\rabbitmqconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC5A18F-D00F-414A-847A-6549BED12C23}|Control.Infrastructure\\Control.Infrastructure.csproj|solutionrelative:control.infrastructure\\messaging\\rabbitmqconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443BD871-D354-4ADA-63CA-790ED4059D72}|ControlService.API\\ControlService.API.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\controlservice.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{443BD871-D354-4ADA-63CA-790ED4059D72}|ControlService.API\\ControlService.API.csproj|solutionrelative:controlservice.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC5A18F-D00F-414A-847A-6549BED12C23}|Control.Infrastructure\\Control.Infrastructure.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.infrastructure\\messaging\\rabbitmqsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC5A18F-D00F-414A-847A-6549BED12C23}|Control.Infrastructure\\Control.Infrastructure.csproj|solutionrelative:control.infrastructure\\messaging\\rabbitmqsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822BC4EB-00C1-4B9A-AF11-45BB81AA27AF}|Control.Application\\Control.Application.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.application\\interfaces\\icargaarchivorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822BC4EB-00C1-4B9A-AF11-45BB81AA27AF}|Control.Application\\Control.Application.csproj|solutionrelative:control.application\\interfaces\\icargaarchivorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443BD871-D354-4ADA-63CA-790ED4059D72}|ControlService.API\\ControlService.API.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\controlservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{443BD871-D354-4ADA-63CA-790ED4059D72}|ControlService.API\\ControlService.API.csproj|solutionrelative:controlservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC5A18F-D00F-414A-847A-6549BED12C23}|Control.Infrastructure\\Control.Infrastructure.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.infrastructure\\persistence\\controldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC5A18F-D00F-414A-847A-6549BED12C23}|Control.Infrastructure\\Control.Infrastructure.csproj|solutionrelative:control.infrastructure\\persistence\\controldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443BD871-D354-4ADA-63CA-790ED4059D72}|ControlService.API\\ControlService.API.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\controlservice.api\\extensions\\diextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{443BD871-D354-4ADA-63CA-790ED4059D72}|ControlService.API\\ControlService.API.csproj|solutionrelative:controlservice.api\\extensions\\diextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822BC4EB-00C1-4B9A-AF11-45BB81AA27AF}|Control.Application\\Control.Application.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.application\\commands\\createcargaarchivo\\createcargaarchivovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822BC4EB-00C1-4B9A-AF11-45BB81AA27AF}|Control.Application\\Control.Application.csproj|solutionrelative:control.application\\commands\\createcargaarchivo\\createcargaarchivovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2CEE9D-D8EF-4CD9-B241-FCDF1574B09D}|Control.Domain\\Control.Domain.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.domain\\entities\\cargaarchivo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2CEE9D-D8EF-4CD9-B241-FCDF1574B09D}|Control.Domain\\Control.Domain.csproj|solutionrelative:control.domain\\entities\\cargaarchivo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2CEE9D-D8EF-4CD9-B241-FCDF1574B09D}|Control.Domain\\Control.Domain.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.domain\\entities\\dataprocesada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2CEE9D-D8EF-4CD9-B241-FCDF1574B09D}|Control.Domain\\Control.Domain.csproj|solutionrelative:control.domain\\entities\\dataprocesada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2CEE9D-D8EF-4CD9-B241-FCDF1574B09D}|Control.Domain\\Control.Domain.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.domain\\entities\\detallecarga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2CEE9D-D8EF-4CD9-B241-FCDF1574B09D}|Control.Domain\\Control.Domain.csproj|solutionrelative:control.domain\\entities\\detallecarga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC5A18F-D00F-414A-847A-6549BED12C23}|Control.Infrastructure\\Control.Infrastructure.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.infrastructure\\storage\\seaweedfssettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC5A18F-D00F-414A-847A-6549BED12C23}|Control.Infrastructure\\Control.Infrastructure.csproj|solutionrelative:control.infrastructure\\storage\\seaweedfssettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822BC4EB-00C1-4B9A-AF11-45BB81AA27AF}|Control.Application\\Control.Application.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.application\\commands\\createcargaarchivo\\createcargaarchivocommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822BC4EB-00C1-4B9A-AF11-45BB81AA27AF}|Control.Application\\Control.Application.csproj|solutionrelative:control.application\\commands\\createcargaarchivo\\createcargaarchivocommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC5A18F-D00F-414A-847A-6549BED12C23}|Control.Infrastructure\\Control.Infrastructure.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.infrastructure\\storage\\models\\seaweedassignresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC5A18F-D00F-414A-847A-6549BED12C23}|Control.Infrastructure\\Control.Infrastructure.csproj|solutionrelative:control.infrastructure\\storage\\models\\seaweedassignresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443BD871-D354-4ADA-63CA-790ED4059D72}|ControlService.API\\ControlService.API.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\controlservice.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{443BD871-D354-4ADA-63CA-790ED4059D72}|ControlService.API\\ControlService.API.csproj|solutionrelative:controlservice.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822BC4EB-00C1-4B9A-AF11-45BB81AA27AF}|Control.Application\\Control.Application.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.application\\interfaces\\ifilestorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822BC4EB-00C1-4B9A-AF11-45BB81AA27AF}|Control.Application\\Control.Application.csproj|solutionrelative:control.application\\interfaces\\ifilestorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC5A18F-D00F-414A-847A-6549BED12C23}|Control.Infrastructure\\Control.Infrastructure.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.infrastructure\\messaging\\rabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC5A18F-D00F-414A-847A-6549BED12C23}|Control.Infrastructure\\Control.Infrastructure.csproj|solutionrelative:control.infrastructure\\messaging\\rabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443BD871-D354-4ADA-63CA-790ED4059D72}|ControlService.API\\ControlService.API.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\controlservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{443BD871-D354-4ADA-63CA-790ED4059D72}|ControlService.API\\ControlService.API.csproj|solutionrelative:controlservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822BC4EB-00C1-4B9A-AF11-45BB81AA27AF}|Control.Application\\Control.Application.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.application\\interfaces\\imessagepublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822BC4EB-00C1-4B9A-AF11-45BB81AA27AF}|Control.Application\\Control.Application.csproj|solutionrelative:control.application\\interfaces\\imessagepublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC5A18F-D00F-414A-847A-6549BED12C23}|Control.Infrastructure\\Control.Infrastructure.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC5A18F-D00F-414A-847A-6549BED12C23}|Control.Infrastructure\\Control.Infrastructure.csproj|solutionrelative:control.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822BC4EB-00C1-4B9A-AF11-45BB81AA27AF}|Control.Application\\Control.Application.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822BC4EB-00C1-4B9A-AF11-45BB81AA27AF}|Control.Application\\Control.Application.csproj|solutionrelative:control.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2CEE9D-D8EF-4CD9-B241-FCDF1574B09D}|Control.Domain\\Control.Domain.csproj|c:\\users\\dell\\desktop\\retometrica\\backend\\controlservice.api\\control.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2CEE9D-D8EF-4CD9-B241-FCDF1574B09D}|Control.Domain\\Control.Domain.csproj|solutionrelative:control.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UploadController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\ControlService.API\\Controllers\\Upload\\UploadController.cs",
+              "RelativeDocumentMoniker": "ControlService.API\\Controllers\\Upload\\UploadController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\ControlService.API\\Controllers\\Upload\\UploadController.cs",
+              "RelativeToolTip": "ControlService.API\\Controllers\\Upload\\UploadController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAB0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:36:43.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateCargaArchivoHandler.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Application\\Commands\\CreateCargaArchivo\\CreateCargaArchivoHandler.cs",
+              "RelativeDocumentMoniker": "Control.Application\\Commands\\CreateCargaArchivo\\CreateCargaArchivoHandler.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Application\\Commands\\CreateCargaArchivo\\CreateCargaArchivoHandler.cs",
+              "RelativeToolTip": "Control.Application\\Commands\\CreateCargaArchivo\\CreateCargaArchivoHandler.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwCUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:48:36.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RabbitMqConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Infrastructure\\Messaging\\RabbitMqConnectionFactory.cs",
+              "RelativeDocumentMoniker": "Control.Infrastructure\\Messaging\\RabbitMqConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Infrastructure\\Messaging\\RabbitMqConnectionFactory.cs",
+              "RelativeToolTip": "Control.Infrastructure\\Messaging\\RabbitMqConnectionFactory.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T17:33:24.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RabbitMqSettings.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Infrastructure\\Messaging\\RabbitMqSettings.cs",
+              "RelativeDocumentMoniker": "Control.Infrastructure\\Messaging\\RabbitMqSettings.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Infrastructure\\Messaging\\RabbitMqSettings.cs",
+              "RelativeToolTip": "Control.Infrastructure\\Messaging\\RabbitMqSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T17:37:34.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CargaArchivoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Infrastructure\\Persistence\\CargaArchivoRepository.cs",
+              "RelativeDocumentMoniker": "Control.Infrastructure\\Persistence\\CargaArchivoRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Infrastructure\\Persistence\\CargaArchivoRepository.cs",
+              "RelativeToolTip": "Control.Infrastructure\\Persistence\\CargaArchivoRepository.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAqwB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:59:55.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICargaArchivoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Application\\Interfaces\\ICargaArchivoRepository.cs",
+              "RelativeDocumentMoniker": "Control.Application\\Interfaces\\ICargaArchivoRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Application\\Interfaces\\ICargaArchivoRepository.cs",
+              "RelativeToolTip": "Control.Application\\Interfaces\\ICargaArchivoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:58:02.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SeaweedFsStorage.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Infrastructure\\Storage\\SeaweedFsStorage.cs",
+              "RelativeDocumentMoniker": "Control.Infrastructure\\Storage\\SeaweedFsStorage.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Infrastructure\\Storage\\SeaweedFsStorage.cs",
+              "RelativeToolTip": "Control.Infrastructure\\Storage\\SeaweedFsStorage.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAawCEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T02:05:01.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\ControlService.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ControlService.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\ControlService.API\\appsettings.Development.json",
+              "RelativeToolTip": "ControlService.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-15T17:36:14.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\ControlService.API\\Program.cs",
+              "RelativeDocumentMoniker": "ControlService.API\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\ControlService.API\\Program.cs",
+              "RelativeToolTip": "ControlService.API\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAjwDIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T17:42:44.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ControlDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Infrastructure\\Persistence\\ControlDbContext.cs",
+              "RelativeDocumentMoniker": "Control.Infrastructure\\Persistence\\ControlDbContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Infrastructure\\Persistence\\ControlDbContext.cs",
+              "RelativeToolTip": "Control.Infrastructure\\Persistence\\ControlDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:59:37.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DIExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\ControlService.API\\Extensions\\DIExtensions.cs",
+              "RelativeDocumentMoniker": "ControlService.API\\Extensions\\DIExtensions.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\ControlService.API\\Extensions\\DIExtensions.cs",
+              "RelativeToolTip": "ControlService.API\\Extensions\\DIExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T23:43:39.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateCargaArchivoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Application\\Commands\\CreateCargaArchivo\\CreateCargaArchivoValidator.cs",
+              "RelativeDocumentMoniker": "Control.Application\\Commands\\CreateCargaArchivo\\CreateCargaArchivoValidator.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Application\\Commands\\CreateCargaArchivo\\CreateCargaArchivoValidator.cs",
+              "RelativeToolTip": "Control.Application\\Commands\\CreateCargaArchivo\\CreateCargaArchivoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:48:46.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CargaArchivo.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Domain\\Entities\\CargaArchivo.cs",
+              "RelativeDocumentMoniker": "Control.Domain\\Entities\\CargaArchivo.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Domain\\Entities\\CargaArchivo.cs",
+              "RelativeToolTip": "Control.Domain\\Entities\\CargaArchivo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:58:46.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DataProcesada.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Domain\\Entities\\DataProcesada.cs",
+              "RelativeDocumentMoniker": "Control.Domain\\Entities\\DataProcesada.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Domain\\Entities\\DataProcesada.cs",
+              "RelativeToolTip": "Control.Domain\\Entities\\DataProcesada.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T03:21:32.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DetalleCarga.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Domain\\Entities\\DetalleCarga.cs",
+              "RelativeDocumentMoniker": "Control.Domain\\Entities\\DetalleCarga.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Domain\\Entities\\DetalleCarga.cs",
+              "RelativeToolTip": "Control.Domain\\Entities\\DetalleCarga.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T03:21:44.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SeaweedFsSettings.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Infrastructure\\Storage\\SeaweedFsSettings.cs",
+              "RelativeDocumentMoniker": "Control.Infrastructure\\Storage\\SeaweedFsSettings.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Infrastructure\\Storage\\SeaweedFsSettings.cs",
+              "RelativeToolTip": "Control.Infrastructure\\Storage\\SeaweedFsSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T02:12:57.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreateCargaArchivoCommand.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Application\\Commands\\CreateCargaArchivo\\CreateCargaArchivoCommand.cs",
+              "RelativeDocumentMoniker": "Control.Application\\Commands\\CreateCargaArchivo\\CreateCargaArchivoCommand.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Application\\Commands\\CreateCargaArchivo\\CreateCargaArchivoCommand.cs",
+              "RelativeToolTip": "Control.Application\\Commands\\CreateCargaArchivo\\CreateCargaArchivoCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:48:15.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SeaweedAssignResponse.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Infrastructure\\Storage\\Models\\SeaweedAssignResponse.cs",
+              "RelativeDocumentMoniker": "Control.Infrastructure\\Storage\\Models\\SeaweedAssignResponse.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Infrastructure\\Storage\\Models\\SeaweedAssignResponse.cs",
+              "RelativeToolTip": "Control.Infrastructure\\Storage\\Models\\SeaweedAssignResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T02:20:05.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\ControlService.API\\Dockerfile",
+              "RelativeDocumentMoniker": "ControlService.API\\Dockerfile",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\ControlService.API\\Dockerfile",
+              "RelativeToolTip": "ControlService.API\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-15T17:49:51.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IFileStorage.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Application\\Interfaces\\IFileStorage.cs",
+              "RelativeDocumentMoniker": "Control.Application\\Interfaces\\IFileStorage.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Application\\Interfaces\\IFileStorage.cs",
+              "RelativeToolTip": "Control.Application\\Interfaces\\IFileStorage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T02:05:28.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RabbitMqPublisher.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Infrastructure\\Messaging\\RabbitMqPublisher.cs",
+              "RelativeDocumentMoniker": "Control.Infrastructure\\Messaging\\RabbitMqPublisher.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Infrastructure\\Messaging\\RabbitMqPublisher.cs",
+              "RelativeToolTip": "Control.Infrastructure\\Messaging\\RabbitMqPublisher.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T17:00:13.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\ControlService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ControlService.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\ControlService.API\\appsettings.json",
+              "RelativeToolTip": "ControlService.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-15T17:36:12.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IMessagePublisher.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Application\\Interfaces\\IMessagePublisher.cs",
+              "RelativeDocumentMoniker": "Control.Application\\Interfaces\\IMessagePublisher.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Application\\Interfaces\\IMessagePublisher.cs",
+              "RelativeToolTip": "Control.Application\\Interfaces\\IMessagePublisher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:57:46.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "Control.Infrastructure\\Class1.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "Control.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T15:53:09.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "Control.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Domain\\Class1.cs",
+              "RelativeToolTip": "Control.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T15:52:44.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "Control.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\RetoMetrica\\BackEnd\\ControlService.API\\Control.Application\\Class1.cs",
+              "RelativeToolTip": "Control.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T15:52:28.149Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
